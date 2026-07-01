@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "invs_3-teste-mesa/1.0.0": {
+        "runtime": {
+          "invs_3-teste-mesa.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "invs_3-teste-mesa/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

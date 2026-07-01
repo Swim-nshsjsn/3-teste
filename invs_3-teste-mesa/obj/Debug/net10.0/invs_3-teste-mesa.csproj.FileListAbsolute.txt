@@ -1,0 +1,14 @@
+C:\Users\mylennapaula\source\repos\invs_3-teste-mesa\invs_3-teste-mesa\bin\Debug\net10.0\invs_3-teste-mesa.exe
+C:\Users\mylennapaula\source\repos\invs_3-teste-mesa\invs_3-teste-mesa\bin\Debug\net10.0\invs_3-teste-mesa.deps.json
+C:\Users\mylennapaula\source\repos\invs_3-teste-mesa\invs_3-teste-mesa\bin\Debug\net10.0\invs_3-teste-mesa.runtimeconfig.json
+C:\Users\mylennapaula\source\repos\invs_3-teste-mesa\invs_3-teste-mesa\bin\Debug\net10.0\invs_3-teste-mesa.dll
+C:\Users\mylennapaula\source\repos\invs_3-teste-mesa\invs_3-teste-mesa\bin\Debug\net10.0\invs_3-teste-mesa.pdb
+C:\Users\mylennapaula\source\repos\invs_3-teste-mesa\invs_3-teste-mesa\obj\Debug\net10.0\invs_3-teste-mesa.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\mylennapaula\source\repos\invs_3-teste-mesa\invs_3-teste-mesa\obj\Debug\net10.0\invs_3-teste-mesa.AssemblyInfoInputs.cache
+C:\Users\mylennapaula\source\repos\invs_3-teste-mesa\invs_3-teste-mesa\obj\Debug\net10.0\invs_3-teste-mesa.AssemblyInfo.cs
+C:\Users\mylennapaula\source\repos\invs_3-teste-mesa\invs_3-teste-mesa\obj\Debug\net10.0\invs_3-teste-mesa.csproj.CoreCompileInputs.cache
+C:\Users\mylennapaula\source\repos\invs_3-teste-mesa\invs_3-teste-mesa\obj\Debug\net10.0\invs_3-teste-mesa.dll
+C:\Users\mylennapaula\source\repos\invs_3-teste-mesa\invs_3-teste-mesa\obj\Debug\net10.0\refint\invs_3-teste-mesa.dll
+C:\Users\mylennapaula\source\repos\invs_3-teste-mesa\invs_3-teste-mesa\obj\Debug\net10.0\invs_3-teste-mesa.pdb
+C:\Users\mylennapaula\source\repos\invs_3-teste-mesa\invs_3-teste-mesa\obj\Debug\net10.0\invs_3-teste-mesa.genruntimeconfig.cache
+C:\Users\mylennapaula\source\repos\invs_3-teste-mesa\invs_3-teste-mesa\obj\Debug\net10.0\ref\invs_3-teste-mesa.dll
